@@ -22,11 +22,8 @@
   "changedFiles": 2,
   "key": "2025-08-09T10-06-33.json",
   "path": "metadata-plugin-modernizer/pipeline-cps-http/modernization-metadata",
-  "checkRuns": {
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "779ccd7ef21004e229037d4a3746574c9bf2cfba"
+  "defaultBranchLatestCommitSha": "82228feead005c5c264ff71addf47c7ba38a1d48"
 }
