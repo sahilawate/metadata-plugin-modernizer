@@ -22,12 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-14-25.json",
   "path": "metadata-plugin-modernizer/extra-tool-installers/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "a7ff8a43fb2339d58544aebfa973c44a00b28da6"
+  "defaultBranchLatestCommitSha": "42d7236858d15771ca264d5f21997db528ee923b"
 }

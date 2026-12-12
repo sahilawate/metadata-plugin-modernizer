@@ -22,14 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-45-33.json",
   "path": "metadata-plugin-modernizer/oss-symbols-api/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "ff8a5631a09dbca93c6b779dc9cc2f88ed70d4ff"
+  "defaultBranchLatestCommitSha": "ca9a723fc0a60bc6d3807bb041877108babdf877"
 }

@@ -22,25 +22,8 @@
   "changedFiles": 4,
   "key": "2026-01-15T16-18-47.json",
   "path": "metadata-plugin-modernizer/pipeline-build-step/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "auto-merge-safe-deps / auto-merge": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "master",
-  "defaultBranchLatestCommitSha": "bda7c5326f1ba3b053af53351420e2fc44b58c18"
+  "defaultBranchLatestCommitSha": "509153b3e9ed422af68fafcd3b5cd6dbe59c1b88"
 }

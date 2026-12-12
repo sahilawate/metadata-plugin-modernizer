@@ -22,13 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-58-23.json",
   "path": "metadata-plugin-modernizer/simple-priority-sorter/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "e90408a960e81f00d44fc2bf317148f49ba66492"
+  "defaultBranchLatestCommitSha": "1d8a6e359222702b39bda80ca5b2931f7a721426"
 }
