@@ -22,25 +22,8 @@
   "changedFiles": 4,
   "key": "2026-01-16T14-53-54.json",
   "path": "metadata-plugin-modernizer/throttle-concurrents/modernization-metadata",
-  "checkRuns": {
-    "CPD": "success",
-    "CheckStyle": "success",
-    "Code Coverage": "success",
-    "ESLint": "success",
-    "Incrementals": "success",
-    "Java Compiler": "success",
-    "JavaDoc": "success",
-    "Jenkins": "success",
-    "Jenkins Security Scan": "success",
-    "Maven": "success",
-    "Open Tasks Scanner": "success",
-    "PMD": "success",
-    "SpotBugs": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "Tests / windows-21 / Build (windows-21)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "master",
-  "defaultBranchLatestCommitSha": "5fde893653ad5e98b3ac5b7d935495c29d8e604c"
+  "defaultBranchLatestCommitSha": "aa9b3ea69412ff4bd1862348cc1bf742ec309c38"
 }
