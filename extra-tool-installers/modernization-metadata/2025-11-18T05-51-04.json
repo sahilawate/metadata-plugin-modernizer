@@ -21,12 +21,8 @@
   "changedFiles": 1,
   "key": "2025-11-18T05-51-04.json",
   "path": "metadata-plugin-modernizer/extra-tool-installers/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "a7ff8a43fb2339d58544aebfa973c44a00b28da6"
+  "defaultBranchLatestCommitSha": "efab71be606e964ab615cd7f5eed35f4bad0ee73"
 }

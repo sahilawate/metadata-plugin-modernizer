@@ -22,12 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-51-46.json",
   "path": "metadata-plugin-modernizer/pipeline-cps-oras/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "58dfa40478ab79c0b52779d514a39a92e88b63b4"
+  "defaultBranchLatestCommitSha": "544ae41f2109d684b78ccfa3b5e829271e8d8404"
 }
