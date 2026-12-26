@@ -22,12 +22,8 @@
   "changedFiles": 5,
   "key": "2026-01-19T13-58-32.json",
   "path": "metadata-plugin-modernizer/job-import-plugin/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "master",
-  "defaultBranchLatestCommitSha": "5d4985c9eec86a53c6103720c31ae8ced2e105e8"
+  "defaultBranchLatestCommitSha": "843c2b75a6be83e049a91bd6e0cbca97aa48922b"
 }
