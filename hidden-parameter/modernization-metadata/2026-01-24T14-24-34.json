@@ -22,14 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-24-34.json",
   "path": "metadata-plugin-modernizer/hidden-parameter/modernization-metadata",
-  "checkRuns": {
-    "Incrementals": "success",
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "4a77e6e4d996d1876b7f0b34d656657b013dd61a"
+  "defaultBranchLatestCommitSha": "b54c4f3b6969cb8e2a7323f42d12a914662f135c"
 }
