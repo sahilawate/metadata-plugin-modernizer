@@ -22,13 +22,8 @@
   "changedFiles": 2,
   "key": "2026-01-24T14-49-16.json",
   "path": "metadata-plugin-modernizer/pipeline-npm/modernization-metadata",
-  "checkRuns": {
-    "Jenkins": null,
-    "Jenkins Security Scan": "success",
-    "Tests / linux-25 / Build (linux-25)": "success",
-    "security-scan / scan": "success"
-  },
+  "checkRuns": {},
   "checkRunsSummary": "success",
   "defaultBranch": "main",
-  "defaultBranchLatestCommitSha": "a2d540315627846f279621077ac6aa11cdcca780"
+  "defaultBranchLatestCommitSha": "37a350411aee56398c785cb28cdbd87d8ae95aac"
 }
